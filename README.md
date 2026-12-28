@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,50:11161f,100:090b10&height=150&section=header&text=VEER.OS&fontSize=52&fontColor=f5b942&fontAlignY=44&desc=VEER%20TEJANI%20%2F%2F%20MERN%20STACK%20%C2%B7%20COMPETITIVE%20PROGRAMMER%20%C2%B7%20CSI%20TECHNICAL%20HEAD&descSize=13&descColor=38bdf8&descAlignY=72" alt="VEER.OS Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,50:11161f,100:090b10&height=150&section=header&text=VEER%20TEJANI&fontSize=46&fontColor=f5b942&fontAlignY=44&desc=MERN%20STACK%20%C2%B7%20COMPETITIVE%20PROGRAMMER%20%C2%B7%20CSI%20TECHNICAL%20HEAD&descSize=13&descColor=38bdf8&descAlignY=72" alt="Veer Tejani Header" width="100%" />
 
 <br />
 
