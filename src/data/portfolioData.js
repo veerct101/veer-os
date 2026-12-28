@@ -65,7 +65,7 @@ export const ABOUT_DATA = {
   name: 'Veer Tejani',
   role: 'MERN Stack Developer & Competitive Programmer',
   summary:
-    'I am a Computer Science and Engineering undergraduate at Nirma University focused on building full-stack web applications with the MERN stack and sharpening algorithmic problem-solving through competitive programming in C++ and JavaScript.',
+    'I am a Computer Science and Engineering undergraduate at Nirma University focused on building full-stack web applications with the MERN stack and sharpening algorithmic problem-solving through competitive programming in C, C++, and JavaScript.',
   education: {
     degree: 'B.Tech in Computer Science and Engineering',
     institution: 'Nirma University, Ahmedabad',
@@ -74,7 +74,7 @@ export const ABOUT_DATA = {
   },
   development: {
     focus: 'MERN Stack Developer',
-    languages: ['C++', 'JavaScript'],
+    languages: ['C', 'C++', 'JavaScript'],
     platforms: ['LeetCode', 'Codeforces', 'CodeChef'],
   },
   leadership: {

@@ -401,8 +401,42 @@
   background: var(--accent-gold-soft);
 }
 
+.skill-foundations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.skill-foundation-card {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.skill-foundation-title {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--accent-gold);
+}
+
+.skill-foundation-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.skill-foundation-item {
+  padding: 0.3rem 0.68rem;
+  border: 1px solid var(--border-subtle);
+  background: #090b10;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
 @media (max-width: 960px) {
-  .skill-universe-layout.has-panel {
+  .skill-universe-layout.has-panel,
+  .skill-foundations-grid {
     grid-template-columns: 1fr;
   }
 

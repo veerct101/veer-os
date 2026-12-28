@@ -2,16 +2,18 @@ import {
   Atom,
   Braces,
   Code2,
-  Container,
   Cpu,
   Database,
   GitBranch,
   Palette,
   Server,
+  Terminal,
   Workflow,
+  Zap,
 } from 'lucide-react';
 
 const ICON_MAP = {
+  c: Terminal,
   cpp: Cpu,
   javascript: Braces,
   html: Code2,
@@ -20,8 +22,9 @@ const ICON_MAP = {
   nodejs: Server,
   expressjs: Workflow,
   mongodb: Database,
+  sqlplus: Database,
+  redis: Zap,
   git: GitBranch,
-  docker: Container,
 };
 
 export function SkillLogo({ id, size = 20, className = '' }) {

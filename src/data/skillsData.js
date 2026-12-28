@@ -1,50 +1,49 @@
 /**
- * Technology nodes and relationship definitions for the VEER.OS Skill Universe.
- * Strictly limited to the 11 specified technologies.
- * Sizes represent relative familiarity visually without invented scores/percentages.
+ * Technology nodes, relationship definitions, concepts, and soft skills
+ * for the VEER.OS Skill Universe.
  */
 
 export const SKILL_CATEGORIES = [
-  { id: 'programming', label: 'Programming', color: '#f5b942' },
+  { id: 'languages', label: 'Languages', color: '#f5b942' },
   { id: 'frontend', label: 'Frontend', color: '#38bdf8' },
   { id: 'backend', label: 'Backend', color: '#818cf8' },
-  { id: 'database', label: 'Database', color: '#10b981' },
+  { id: 'database', label: 'Database & Caching', color: '#10b981' },
   { id: 'tools', label: 'Tools', color: '#e2a3ff' },
 ];
 
 export const SKILL_NODES_DATA = [
   {
-    id: 'javascript',
-    name: 'JavaScript',
-    category: 'Programming',
-    categoryId: 'programming',
-    size: 'lg',
-    position: { x: 420, y: 240 },
-    floatDelay: 0,
+    id: 'c',
+    name: 'C',
+    category: 'Languages',
+    categoryId: 'languages',
+    size: 'md',
+    position: { x: 40, y: 150 },
+    floatDelay: 0.4,
     description:
-      'Dynamic high-level language powering interactive browser interfaces and server-side runtimes.',
+      'Procedural systems programming language foundational to operating systems, memory management, and low-level computing.',
   },
   {
     id: 'cpp',
     name: 'C++',
-    category: 'Programming',
-    categoryId: 'programming',
+    category: 'Languages',
+    categoryId: 'languages',
     size: 'lg',
-    position: { x: 110, y: 90 },
+    position: { x: 165, y: 80 },
     floatDelay: 0.6,
     description:
-      'Statically typed, compiled systems and algorithmic programming language known for fine-grained performance control.',
+      'Statically typed, compiled language used for competitive programming, data structures, and object-oriented systems.',
   },
   {
-    id: 'react',
-    name: 'React',
-    category: 'Frontend',
-    categoryId: 'frontend',
+    id: 'javascript',
+    name: 'JavaScript',
+    category: 'Languages',
+    categoryId: 'languages',
     size: 'lg',
-    position: { x: 220, y: 280 },
-    floatDelay: 0.3,
+    position: { x: 420, y: 220 },
+    floatDelay: 0,
     description:
-      'Component-based UI library for building declarative, stateful web interfaces in JavaScript.',
+      'Dynamic high-level language powering interactive browser interfaces and server-side Node.js runtimes.',
   },
   {
     id: 'html',
@@ -52,7 +51,7 @@ export const SKILL_NODES_DATA = [
     category: 'Frontend',
     categoryId: 'frontend',
     size: 'md',
-    position: { x: 60, y: 230 },
+    position: { x: 65, y: 285 },
     floatDelay: 0.9,
     description:
       'Standard markup language defining the semantic structure and accessibility of web documents.',
@@ -63,10 +62,21 @@ export const SKILL_NODES_DATA = [
     category: 'Frontend',
     categoryId: 'frontend',
     size: 'md',
-    position: { x: 120, y: 400 },
+    position: { x: 160, y: 405 },
     floatDelay: 1.2,
     description:
       'Stylesheet language controlling layout, responsive grids, typography, and visual motion on the web.',
+  },
+  {
+    id: 'react',
+    name: 'React.js',
+    category: 'Frontend',
+    categoryId: 'frontend',
+    size: 'lg',
+    position: { x: 240, y: 265 },
+    floatDelay: 0.3,
+    description:
+      'Component-based UI library for building declarative, stateful web interfaces in JavaScript.',
   },
   {
     id: 'nodejs',
@@ -74,7 +84,7 @@ export const SKILL_NODES_DATA = [
     category: 'Backend',
     categoryId: 'backend',
     size: 'lg',
-    position: { x: 640, y: 220 },
+    position: { x: 635, y: 205 },
     floatDelay: 0.4,
     description:
       'Asynchronous event-driven JavaScript runtime built on V8 for scalable network and server applications.',
@@ -85,7 +95,7 @@ export const SKILL_NODES_DATA = [
     category: 'Backend',
     categoryId: 'backend',
     size: 'md',
-    position: { x: 780, y: 340 },
+    position: { x: 785, y: 315 },
     floatDelay: 1.0,
     description:
       'Minimal, flexible Node.js web framework for building REST APIs, middleware pipelines, and server routing.',
@@ -93,13 +103,35 @@ export const SKILL_NODES_DATA = [
   {
     id: 'mongodb',
     name: 'MongoDB',
-    category: 'Database',
+    category: 'Database & Caching',
     categoryId: 'database',
     size: 'md',
-    position: { x: 610, y: 410 },
+    position: { x: 560, y: 395 },
     floatDelay: 0.7,
     description:
       'Document-oriented NoSQL database storing flexible JSON-like BSON records with indexing and aggregation.',
+  },
+  {
+    id: 'sqlplus',
+    name: 'SQL*Plus',
+    category: 'Database & Caching',
+    categoryId: 'database',
+    size: 'sm',
+    position: { x: 390, y: 415 },
+    floatDelay: 1.1,
+    description:
+      'Command-line SQL interface for querying relational schemas, PL/SQL blocks, and database management.',
+  },
+  {
+    id: 'redis',
+    name: 'Redis',
+    category: 'Database & Caching',
+    categoryId: 'database',
+    size: 'md',
+    position: { x: 750, y: 430 },
+    floatDelay: 0.5,
+    description:
+      'In-memory key-value data store used for low-latency caching, session storage, and fast backend workflows.',
   },
   {
     id: 'git',
@@ -107,7 +139,7 @@ export const SKILL_NODES_DATA = [
     category: 'Tools',
     categoryId: 'tools',
     size: 'md',
-    position: { x: 350, y: 70 },
+    position: { x: 370, y: 70 },
     floatDelay: 0.2,
     description:
       'Distributed version control system for tracking source code history, branching, and collaboration.',
@@ -118,36 +150,41 @@ export const SKILL_NODES_DATA = [
     category: 'Tools',
     categoryId: 'tools',
     size: 'md',
-    position: { x: 560, y: 65 },
+    position: { x: 580, y: 65 },
     floatDelay: 0.8,
     description:
       'Cloud platform built around Git for hosting repositories, pull requests, and developer collaboration.',
   },
-  {
-    id: 'docker',
-    name: 'Docker',
-    category: 'Tools',
-    categoryId: 'tools',
-    size: 'sm',
-    position: { x: 800, y: 120 },
-    floatDelay: 1.4,
-    description:
-      'Containerization platform packaging applications and their dependencies into portable, reproducible environments.',
-  },
 ];
 
 export const SKILL_CONNECTIONS = [
+  { id: 'e-c-cpp', source: 'c', target: 'cpp', relation: 'Foundation for' },
+  { id: 'e-cpp-git', source: 'cpp', target: 'git', relation: 'Versioned with' },
+  { id: 'e-git-github', source: 'git', target: 'github', relation: 'Syncs with' },
   { id: 'e-react-js', source: 'react', target: 'javascript', relation: 'Built with' },
+  { id: 'e-react-html', source: 'react', target: 'html', relation: 'Renders to' },
+  { id: 'e-react-css', source: 'react', target: 'css', relation: 'Styled with' },
+  { id: 'e-html-css', source: 'html', target: 'css', relation: 'Styled by' },
   { id: 'e-node-js', source: 'nodejs', target: 'javascript', relation: 'Executes' },
   { id: 'e-express-node', source: 'expressjs', target: 'nodejs', relation: 'Runs on' },
   { id: 'e-mongo-node', source: 'mongodb', target: 'nodejs', relation: 'Connects with' },
   { id: 'e-mongo-express', source: 'mongodb', target: 'expressjs', relation: 'API persistence' },
-  { id: 'e-git-github', source: 'git', target: 'github', relation: 'Syncs with' },
-  { id: 'e-html-css', source: 'html', target: 'css', relation: 'Styled by' },
-  { id: 'e-react-html', source: 'react', target: 'html', relation: 'Renders to' },
-  { id: 'e-react-css', source: 'react', target: 'css', relation: 'Styled with' },
-  { id: 'e-docker-node', source: 'docker', target: 'nodejs', relation: 'Containers for' },
-  { id: 'e-cpp-git', source: 'cpp', target: 'git', relation: 'Versioned with' },
+  { id: 'e-redis-node', source: 'redis', target: 'nodejs', relation: 'Caches for' },
+  { id: 'e-redis-express', source: 'redis', target: 'expressjs', relation: 'Session & cache' },
+];
+
+export const CORE_CONCEPTS = [
+  'Data Structures and Algorithms',
+  'Object Oriented Programming',
+  'Operating System',
+  'Database Management System',
+];
+
+export const SOFT_SKILLS = [
+  'Problem Solving',
+  'Teamwork',
+  'Leadership',
+  'Time Management',
 ];
 
 export function getSkillById(id) {

@@ -68,9 +68,9 @@ export function AboutView({ onBackToTerminal, onNavigate }) {
           </div>
 
           <p className="about-card-text">
-            Building full-stack web applications with React, Node.js,
-            Express.js, and MongoDB, backed by strong fundamentals in C++ and
-            JavaScript.
+            Building full-stack web applications with React.js, Node.js,
+            Express.js, MongoDB, and Redis, backed by strong fundamentals in C,
+            C++, and JavaScript.
           </p>
 
           <div className="about-pill-group">

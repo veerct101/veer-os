@@ -8,11 +8,13 @@ import {
 } from '@xyflow/react';
 import { RotateCcw } from 'lucide-react';
 import {
+  CORE_CONCEPTS,
   getRelatedSkills,
   getSkillById,
   SKILL_CATEGORIES,
   SKILL_CONNECTIONS,
   SKILL_NODES_DATA,
+  SOFT_SKILLS,
 } from '../../data/skillsData.js';
 import { SkillBubbleNode } from './SkillBubbleNode.jsx';
 import { SkillInfoPanel } from './SkillInfoPanel.jsx';
@@ -247,6 +249,31 @@ function SkillUniverseCanvas() {
             );
           })}
         </div>
+      </div>
+
+      {/* Concepts & Soft Skills */}
+      <div className="skill-foundations-grid">
+        <section className="glass-panel skill-foundation-card">
+          <h3 className="skill-foundation-title mono">CONCEPTS</h3>
+          <div className="skill-foundation-list">
+            {CORE_CONCEPTS.map((concept) => (
+              <span key={concept} className="skill-foundation-item mono">
+                {concept}
+              </span>
+            ))}
+          </div>
+        </section>
+
+        <section className="glass-panel skill-foundation-card">
+          <h3 className="skill-foundation-title mono">SOFT SKILLS</h3>
+          <div className="skill-foundation-list">
+            {SOFT_SKILLS.map((skill) => (
+              <span key={skill} className="skill-foundation-item mono">
+                {skill}
+              </span>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
