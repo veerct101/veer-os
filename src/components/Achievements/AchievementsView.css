@@ -1,0 +1,100 @@
+.achievements-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.achievements-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-4);
+}
+
+.achievement-card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  border-top: 2px solid var(--ach-accent, var(--accent-green));
+  background: var(--gradient-surface);
+  transition: transform var(--transition-base),
+    border-color var(--transition-fast);
+}
+
+.achievement-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ach-accent, var(--accent-green));
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.achievement-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  color: var(--ach-accent, var(--accent-green));
+  background: rgba(6, 8, 10, 0.65);
+  border: 1px solid var(--border-subtle);
+}
+
+.achievement-badge {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.58rem;
+  border-radius: var(--radius-pill);
+  color: var(--ach-accent, var(--accent-green));
+  background: rgba(6, 8, 10, 0.65);
+  border: 1px solid var(--border-subtle);
+}
+
+.achievement-highlight {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--ach-accent, var(--accent-green));
+  letter-spacing: -0.01em;
+}
+
+.achievement-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.achievement-title {
+  font-size: 1.08rem;
+}
+
+.achievement-subtitle {
+  font-size: 0.82rem;
+  color: var(--accent-cyan);
+}
+
+.achievement-desc {
+  margin-top: 0.2rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.achievement-footer {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}

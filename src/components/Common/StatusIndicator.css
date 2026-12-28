@@ -1,0 +1,51 @@
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(12, 18, 24, 0.75);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.status-indicator.is-compact {
+  padding: 0.15rem 0.5rem;
+  border-color: transparent;
+  background: transparent;
+  font-size: 0.7rem;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-online .status-dot {
+  background-color: var(--status-online);
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.55);
+}
+
+.status-online .status-label {
+  color: var(--text-primary);
+}
+
+.status-offline .status-dot {
+  background-color: var(--status-offline);
+  box-shadow: 0 0 8px rgba(255, 82, 82, 0.55);
+}
+
+.status-offline .status-label {
+  color: #ff9e9e;
+}
+
+.status-planned .status-dot {
+  background-color: var(--status-planned);
+  box-shadow: 0 0 6px rgba(0, 229, 255, 0.45);
+}

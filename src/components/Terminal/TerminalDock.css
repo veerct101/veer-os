@@ -1,0 +1,57 @@
+.terminal-dock-root {
+  position: fixed;
+  right: var(--space-5);
+  bottom: calc(var(--statusbar-height) + var(--space-4));
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-3);
+  pointer-events: none;
+}
+
+.terminal-dock-panel {
+  width: min(560px, calc(100vw - 2rem));
+  pointer-events: auto;
+}
+
+.terminal-dock-fab {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.58rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: rgba(8, 13, 18, 0.92);
+  backdrop-filter: var(--glass-blur);
+  color: var(--accent-green);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-glow-xs), var(--shadow-panel);
+  transition: transform var(--transition-fast),
+    background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.terminal-dock-fab:hover {
+  transform: translateY(-2px);
+  background: var(--accent-green-soft);
+  box-shadow: var(--shadow-glow-sm), var(--shadow-panel);
+}
+
+.terminal-dock-fab.is-open {
+  border-color: var(--border-cyan);
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 640px) {
+  .terminal-dock-root {
+    right: var(--space-3);
+    bottom: calc(var(--statusbar-height) + var(--space-3));
+  }
+
+  .terminal-dock-panel {
+    width: calc(100vw - 1.5rem);
+  }
+}

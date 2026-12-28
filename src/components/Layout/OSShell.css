@@ -1,0 +1,164 @@
+.os-shell {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.os-main {
+  flex: 1;
+  min-width: 0;
+  padding: 0 var(--space-6) var(--space-12);
+}
+
+.os-content-container {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Editorial Horizontal Tab Bar */
+.section-nav {
+  margin-top: var(--space-10);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-nav-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.75rem 0.1rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.section-nav-item:hover {
+  color: var(--text-primary);
+}
+
+.section-nav-item.is-active {
+  color: var(--text-primary);
+}
+
+.section-nav-item.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--accent-gold);
+}
+
+/* Numbered Section Header */
+.editorial-section-header {
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-6);
+}
+
+.editorial-header-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.editorial-code {
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-gold);
+  margin-bottom: 0.35rem;
+}
+
+.editorial-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.editorial-counter {
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.editorial-rule {
+  margin-top: var(--space-4);
+  height: 1px;
+  background: var(--border-subtle);
+}
+
+.editorial-section-body {
+  min-height: 420px;
+}
+
+/* Minimalist Footer */
+.os-footer {
+  margin-top: var(--space-12);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.os-footer-inner {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+}
+
+.scroll-top-btn {
+  position: fixed;
+  left: 50%;
+  bottom: var(--space-4);
+  transform: translateX(-50%);
+  z-index: 35;
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+  display: grid;
+  place-items: center;
+  background: #11161f;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.scroll-top-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--accent-gold);
+}
+
+@media (max-width: 760px) {
+  .os-main {
+    padding: 0 var(--space-4) var(--space-10);
+  }
+
+  .section-nav {
+    gap: 0.45rem 1.15rem;
+  }
+
+  .os-footer-inner {
+    padding: var(--space-5) var(--space-4);
+    justify-content: center;
+    text-align: center;
+  }
+}

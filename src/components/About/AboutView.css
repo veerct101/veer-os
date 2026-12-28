@@ -1,0 +1,149 @@
+.about-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about-intro-bar {
+  padding: var(--space-5);
+  display: grid;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.4fr);
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.about-name {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.about-role {
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  color: var(--accent-gold);
+}
+
+.about-summary {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.about-card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about-interests-card {
+  grid-column: 1 / -1;
+}
+
+.about-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.about-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--accent-cyan);
+  background: var(--accent-cyan-soft);
+  border: 1px solid var(--border-cyan);
+}
+
+.about-card-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.about-card-title {
+  font-size: 1.12rem;
+}
+
+.about-edu-degree {
+  font-size: 0.94rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.about-edu-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.about-metric-box {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: rgba(6, 8, 10, 0.62);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.about-metric-val {
+  font-size: 1.08rem;
+}
+
+.about-card-text {
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.about-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.about-pill {
+  font-size: 0.75rem;
+  padding: 0.26rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(6, 8, 10, 0.58);
+  color: var(--text-primary);
+}
+
+.about-pill.is-accent {
+  border-color: var(--border-default);
+  background: var(--accent-green-soft);
+  color: var(--accent-green);
+}
+
+.about-inline-link {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  color: var(--accent-cyan);
+  margin-top: auto;
+}
+
+.about-inline-link:hover {
+  color: var(--accent-green);
+}
+
+@media (max-width: 900px) {
+  .about-intro-bar,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
